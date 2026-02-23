@@ -1,7 +1,5 @@
 # Customer-segmentation-dashboard
 
-# Customer Segmentation Dashboard
-
 ## Overview
 An end-to-end customer segmentation project using RFM analysis and K-Means clustering on 500K+ e-commerce transactions, visualized in an interactive Power BI dashboard.
 
